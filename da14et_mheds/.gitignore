@@ -1,0 +1,21 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+/build/
+
+# Android Studio
+*.iml
+.idea/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
